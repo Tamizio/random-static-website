@@ -49,6 +49,7 @@
     <nav class="nav__links" aria-label="Main">
       <a href="#what">What it does</a>
       <a href="#pack">Evidence pack</a>
+      <a href="#bench">Benchmark</a>
       <a href="#how">Pilot</a>
     </nav>
     <div class="nav__tools">
@@ -213,6 +214,31 @@
           </div>
           <p class="walk__links"><a class="link" href="assets/sample-evidence-pack.pdf">Open the sample PDF (A4, 1 page)</a></p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02b SPANISH BENCHMARK ========================================== -->
+<section class="sec bench" id="bench" data-side="right" aria-labelledby="bench-h">
+  <div class="wrap split">
+    <div class="split__ghost" aria-hidden="true"></div>
+    <div class="split__body">
+      <h2 class="h2" id="bench-h" data-words>How well free detectors read Spanish</h2>
+      <div class="prose">
+        <p>Three free detectors that run on your own machines, tested on 2,000 made-up Spanish documents: support tickets, HR files, bank letters, chats and more, full of DNI, NIE, IBAN, social security numbers, phone numbers and addresses. Each figure is the share of personal data that detector fully hid, on a test set none of them was tuned on.</p>
+      </div>
+
+      <dl class="figs">
+        <div class="fig fig--hot" style="--tone: var(--gold); --fill: 85"><dt>fully hidden by GLiNER-PII (NVIDIA)</dt><dd><span data-count="85.0" data-dec="1">85.0</span>%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 75"><dt>fully hidden by OpenAI Privacy Filter</dt><dd><span data-count="75.0" data-dec="1">75.0</span>%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 62.8"><dt>fully hidden by Presidio, Spanish setup</dt><dd><span data-count="62.8" data-dec="1">62.8</span>%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 58"><dt>of street addresses hidden by the best one (GLiNER-PII). Presidio: 1.8%</dt><dd>58.0%</dd></div>
+      </dl>
+      <p class="figs__note">7,210 items in the test set. Each figure is within about one point either way (95% confidence).</p>
+
+      <div class="prose">
+        <p>Addresses are the hardest part, and no single detector is best at everything: GLiNER-PII wins on names and addresses, Privacy Filter on email, DNI, NIE and social security numbers. These results decide which detectors Tamizio uses. Data, scorer and per-type results are <a class="link" href="https://github.com/Tamizio/tamizio-es-pii-benchmark">on GitHub</a>.</p>
       </div>
     </div>
   </div>

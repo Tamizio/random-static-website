@@ -50,6 +50,7 @@
     <nav class="nav__links" aria-label="Principal">
       <a href="#what">Qué hace</a>
       <a href="#pack">Informe</a>
+      <a href="#bench">Benchmark</a>
       <a href="#how">Piloto</a>
     </nav>
     <div class="nav__tools">
@@ -214,6 +215,31 @@
           </div>
           <p class="walk__links"><a class="link" href="../assets/sample-evidence-pack.pdf">Abrir el PDF de ejemplo (A4, 1 página, en inglés)</a></p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02b BENCHMARK EN ESPAÑOL ======================================== -->
+<section class="sec bench" id="bench" data-side="right" aria-labelledby="bench-h">
+  <div class="wrap split">
+    <div class="split__ghost" aria-hidden="true"></div>
+    <div class="split__body">
+      <h2 class="h2" id="bench-h" data-words>Cómo leen el español los detectores gratuitos</h2>
+      <div class="prose">
+        <p>Tres detectores gratuitos que funcionan en tus máquinas, probados con 2.000 documentos inventados en español: tickets de soporte, expedientes de RR.&nbsp;HH., cartas del banco, chats y más, llenos de DNI, NIE, IBAN, números de la Seguridad Social, teléfonos y direcciones. Cada cifra es la parte de los datos personales que ese detector ocultó por completo, en un conjunto de prueba con el que ninguno se ajustó.</p>
+      </div>
+
+      <dl class="figs">
+        <div class="fig fig--hot" style="--tone: var(--gold); --fill: 85"><dt>ocultado por completo por GLiNER-PII (NVIDIA)</dt><dd><span data-count="85.0" data-dec="1">85,0</span>&nbsp;%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 75"><dt>ocultado por completo por OpenAI Privacy Filter</dt><dd><span data-count="75.0" data-dec="1">75,0</span>&nbsp;%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 62.8"><dt>ocultado por completo por Presidio, configurado para español</dt><dd><span data-count="62.8" data-dec="1">62,8</span>&nbsp;%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 58"><dt>de las direcciones postales ocultadas por el mejor (GLiNER-PII). Presidio: 1,8&nbsp;%</dt><dd>58,0&nbsp;%</dd></div>
+      </dl>
+      <p class="figs__note">7.210 datos en el conjunto de prueba. Cada cifra tiene un margen de un punto arriba o abajo (95&nbsp;% de confianza).</p>
+
+      <div class="prose">
+        <p>Las direcciones son lo más difícil, y ningún detector gana en todo: GLiNER-PII acierta más con nombres y direcciones, Privacy Filter con email, DNI, NIE y números de la Seguridad Social. Estos resultados deciden qué detectores usa Tamizio. Los datos, el evaluador y los resultados por tipo están <a class="link" href="https://github.com/Tamizio/tamizio-es-pii-benchmark">en GitHub</a>.</p>
       </div>
     </div>
   </div>
