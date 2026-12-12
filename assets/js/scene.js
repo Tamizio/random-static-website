@@ -283,7 +283,7 @@ function start() {
 
   /* ------------------------------------------------------ layout and scroll */
   let W = 1, H = 1, mobile = false, projK = 1;
-  const anchors = { what: null, pack: null, how: null, pilot: null };
+  const anchors = { what: null, pack: null, bench: null, how: null, pilot: null };
   function measure() {
     W = window.innerWidth; H = window.innerHeight;
     mobile = W < 641;
@@ -294,6 +294,7 @@ function start() {
     const top = el => el ? el.getBoundingClientRect().top + window.scrollY : 0;
     anchors.what = top(document.getElementById("what"));
     anchors.pack = top(document.getElementById("pack"));
+    anchors.bench = top(document.getElementById("bench"));
     anchors.how = top(document.getElementById("how"));
     anchors.pilot = top(document.getElementById("pilot"));
     const sp = document.querySelector(".pilot__space");
@@ -312,8 +313,8 @@ function start() {
       : W < 1025
         ? { hero: [0.2, -0.12, 0.8], x: 0.22, ys: -0.3, s: 0.62, pilot: [0, -0.2, 0.9], dx: 0.05, dy: 0.04 }
         : { hero: [0.28, 0.02, 0.82], x: 0.24, ys: 0, s: 0.9, pilot: [0, -0.2, 0.92], dx: 0.035, dy: 0.09 };
-    // sides per section: what = left, pack = right, how = left (matches the text columns on desktop)
-    const sides = [[anchors.what, -1], [anchors.pack, 1], [anchors.how, -1]];
+    // sides per section: what = left, pack = right, bench = left, how = right (matches the text columns on desktop)
+    const sides = [[anchors.what, -1], [anchors.pack, 1], [anchors.bench, -1], [anchors.how, 1]];
     let x = D.hero[0], yy = D.hero[1], sc = D.hero[2];
     const a = smooth(clamp01(y / Math.max(1, Math.min(H, anchors.what))));               // first scroll: hero -> first side
     x = lerp(D.hero[0], sides[0][1] * D.x, a); yy = lerp(D.hero[1], D.ys, a); sc = lerp(D.hero[2], D.s, a);
