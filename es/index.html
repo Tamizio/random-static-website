@@ -225,21 +225,21 @@
   <div class="wrap split">
     <div class="split__ghost" aria-hidden="true"></div>
     <div class="split__body">
-      <h2 class="h2" id="bench-h" data-words>Cómo leen el español los detectores gratuitos</h2>
+      <h2 class="h2" id="bench-h" data-words>Cómo lee Tamizio el español</h2>
       <div class="prose">
-        <p>Tres detectores gratuitos que funcionan en tus máquinas, probados con 2.000 documentos inventados en español: tickets de soporte, expedientes de RR.&nbsp;HH., cartas del banco, chats y más, llenos de DNI, NIE, IBAN, números de la Seguridad Social, teléfonos y direcciones. Cada cifra es la parte de los datos personales que ese detector ocultó por completo, en un conjunto de prueba con el que ninguno se ajustó.</p>
+        <p>Probado con 2.000 documentos inventados en español: pedidos de farmacia, multas de tráfico, permisos de residencia, chats de WhatsApp, transcripciones de llamadas y más, llenos de DNI, NIE, IBAN, números de la Seguridad Social, teléfonos y direcciones. Primero congelamos Tamizio, después creamos este conjunto de prueba y lo ejecutamos una sola vez. No se ajustó nada con él. Cada cifra es la parte de los datos personales que quedó oculta por completo.</p>
       </div>
 
       <dl class="figs">
-        <div class="fig fig--hot" style="--tone: var(--gold); --fill: 85"><dt>ocultado por completo por GLiNER-PII (NVIDIA)</dt><dd><span data-count="85.0" data-dec="1">85,0</span>&nbsp;%</dd></div>
-        <div class="fig" style="--tone: var(--paper); --fill: 75"><dt>ocultado por completo por OpenAI Privacy Filter</dt><dd><span data-count="75.0" data-dec="1">75,0</span>&nbsp;%</dd></div>
-        <div class="fig" style="--tone: var(--paper); --fill: 62.8"><dt>ocultado por completo por Presidio, configurado para español</dt><dd><span data-count="62.8" data-dec="1">62,8</span>&nbsp;%</dd></div>
-        <div class="fig" style="--tone: var(--paper); --fill: 58"><dt>de las direcciones postales ocultadas por el mejor (GLiNER-PII). Presidio: 1,8&nbsp;%</dt><dd>58,0&nbsp;%</dd></div>
+        <div class="fig fig--hot" style="--tone: var(--gold); --fill: 97.4"><dt>ocultado por completo por Tamizio (con GPU)</dt><dd><span data-count="97.4" data-dec="1">97,4</span>&nbsp;%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 82.7"><dt>ocultado por completo por Tamizio en un equipo sin GPU</dt><dd><span data-count="82.7" data-dec="1">82,7</span>&nbsp;%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 89.2"><dt>ocultado por completo por GLiNER-PII (NVIDIA) por sí solo</dt><dd><span data-count="89.2" data-dec="1">89,2</span>&nbsp;%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 69.6"><dt>ocultado por completo por Presidio por sí solo, configurado para español</dt><dd><span data-count="69.6" data-dec="1">69,6</span>&nbsp;%</dd></div>
       </dl>
-      <p class="figs__note">7.210 datos en el conjunto de prueba. Cada cifra tiene un margen de un punto arriba o abajo (95&nbsp;% de confianza).</p>
+      <p class="figs__note">7.703 datos en el conjunto de prueba. Cada cifra tiene un margen de un punto arriba o abajo (95&nbsp;% de confianza). Más o menos 1 de cada 5 cosas que oculta Tamizio no es un dato personal.</p>
 
       <div class="prose">
-        <p>Las direcciones son lo más difícil, y ningún detector gana en todo: GLiNER-PII acierta más con nombres y direcciones, Privacy Filter con email, DNI, NIE y números de la Seguridad Social. Estos resultados deciden qué detectores usa Tamizio. Los datos, el evaluador y los resultados por tipo están <a class="link" href="https://github.com/Tamizio/tamizio-es-pii-benchmark">en GitHub</a>.</p>
+        <p>Las direcciones siguen siendo lo más difícil. Los datos, el evaluador, los resultados por tipo y cómo llegamos a estas cifras están <a class="link" href="https://github.com/Tamizio/tamizio-es-pii-benchmark">en GitHub</a>.</p>
       </div>
     </div>
   </div>
