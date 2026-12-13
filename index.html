@@ -224,21 +224,21 @@
   <div class="wrap split">
     <div class="split__ghost" aria-hidden="true"></div>
     <div class="split__body">
-      <h2 class="h2" id="bench-h" data-words>How well free detectors read Spanish</h2>
+      <h2 class="h2" id="bench-h" data-words>How well Tamizio reads Spanish</h2>
       <div class="prose">
-        <p>Three free detectors that run on your own machines, tested on 2,000 made-up Spanish documents: support tickets, HR files, bank letters, chats and more, full of DNI, NIE, IBAN, social security numbers, phone numbers and addresses. Each figure is the share of personal data that detector fully hid, on a test set none of them was tuned on.</p>
+        <p>Tested on 2,000 made-up Spanish documents: pharmacy orders, traffic fines, residence permits, WhatsApp chats, call transcripts and more, full of DNI, NIE, IBAN, social security numbers, phone numbers and addresses. We froze Tamizio first, then built this test set, then ran it once. Nothing was tuned on it. Each figure is the share of personal data that was fully hidden.</p>
       </div>
 
       <dl class="figs">
-        <div class="fig fig--hot" style="--tone: var(--gold); --fill: 85"><dt>fully hidden by GLiNER-PII (NVIDIA)</dt><dd><span data-count="85.0" data-dec="1">85.0</span>%</dd></div>
-        <div class="fig" style="--tone: var(--paper); --fill: 75"><dt>fully hidden by OpenAI Privacy Filter</dt><dd><span data-count="75.0" data-dec="1">75.0</span>%</dd></div>
-        <div class="fig" style="--tone: var(--paper); --fill: 62.8"><dt>fully hidden by Presidio, Spanish setup</dt><dd><span data-count="62.8" data-dec="1">62.8</span>%</dd></div>
-        <div class="fig" style="--tone: var(--paper); --fill: 58"><dt>of street addresses hidden by the best one (GLiNER-PII). Presidio: 1.8%</dt><dd>58.0%</dd></div>
+        <div class="fig fig--hot" style="--tone: var(--gold); --fill: 97.4"><dt>fully hidden by Tamizio (with a GPU)</dt><dd><span data-count="97.4" data-dec="1">97.4</span>%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 82.7"><dt>fully hidden by Tamizio on a machine without a GPU</dt><dd><span data-count="82.7" data-dec="1">82.7</span>%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 89.2"><dt>fully hidden by GLiNER-PII (NVIDIA) on its own</dt><dd><span data-count="89.2" data-dec="1">89.2</span>%</dd></div>
+        <div class="fig" style="--tone: var(--paper); --fill: 69.6"><dt>fully hidden by Presidio on its own, Spanish setup</dt><dd><span data-count="69.6" data-dec="1">69.6</span>%</dd></div>
       </dl>
-      <p class="figs__note">7,210 items in the test set. Each figure is within about one point either way (95% confidence).</p>
+      <p class="figs__note">7,703 items in the test set. Each figure is within about one point either way (95% confidence). About 1 in 5 things Tamizio hides is not personal data.</p>
 
       <div class="prose">
-        <p>Addresses are the hardest part, and no single detector is best at everything: GLiNER-PII wins on names and addresses, Privacy Filter on email, DNI, NIE and social security numbers. These results decide which detectors Tamizio uses. Data, scorer and per-type results are <a class="link" href="https://github.com/Tamizio/tamizio-es-pii-benchmark">on GitHub</a>.</p>
+        <p>Addresses are still the hardest part. The data, the scorer, the per-type results and how we got these numbers are <a class="link" href="https://github.com/Tamizio/tamizio-es-pii-benchmark">on GitHub</a>.</p>
       </div>
     </div>
   </div>
