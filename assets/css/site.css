@@ -310,6 +310,15 @@ main { position: relative; z-index: 1; }
 .footer__links { display: grid; grid-template-columns: repeat(3, auto); gap: .6rem 2.4rem; font-size: max(14px, .95rem); }
 .footer__links a { color: var(--text-main); text-decoration: none; }
 .footer__links a:hover { color: var(--iris); }
+.footer__links button { justify-self: start; padding: 0; border: 0; background: none; font: inherit; color: var(--text-main); text-align: left; cursor: pointer; }
+.footer__links button[hidden] { display: none; }
+.footer__links button:hover { color: var(--iris); }
+
+/* ---------- analytics question: both answers look the same on purpose ---------- */
+.consent { position: fixed; z-index: 60; right: 1rem; bottom: 1rem; width: min(27rem, calc(100vw - 2rem)); padding: 1.1rem 1.2rem; background: var(--ink-2); border: 1px solid var(--border-mid); border-radius: .55rem; color: var(--body); font-size: 15px; line-height: 1.5; }
+.consent .btn { font-family: inherit; }
+.consent p { margin: 0 0 .9rem; }
+.consent__btns { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
 .footer__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 3rem; font-size: 13px; color: var(--text-sub); }
 
 /* ---------- tablet / phone ---------- */
