@@ -1,8 +1,8 @@
 /* Google Analytics 4, loaded only after the visitor accepts. Nothing is requested from Google before that.
-   Paste the measurement ID (G-XXXXXXXXXX) below. While it is empty there is no banner and no analytics. */
+   If GA_ID is emptied there is no banner and no analytics. */
 (function () {
   "use strict";
-  const GA_ID = "";
+  const GA_ID = "G-LDW6P8167H";
 
   const KEY = "tamizio-analytics";
   const ASK_AGAIN = 365 * 864e5;      // ask again after 12 months
