@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tamizio.eu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamizio.eu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tamizio.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamizio.eu/"/>
+  </url>
+  <url>
+    <loc>https://tamizio.eu/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamizio.eu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tamizio.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamizio.eu/"/>
+  </url>
+  <url>
+    <loc>https://tamizio.eu/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamizio.eu/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tamizio.eu/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamizio.eu/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://tamizio.eu/es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamizio.eu/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tamizio.eu/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamizio.eu/privacy.html"/>
+  </url>
+</urlset>
